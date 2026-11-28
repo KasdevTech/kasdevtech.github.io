@@ -7,7 +7,39 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <copyright>KASDEVTECH</copyright>
-    <lastBuildDate>Fri, 27 Nov 2026 22:16:05 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 28 Nov 2026 21:13:14 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>CloudBolt Wants to Show Which Kubernetes Pods Run Up the GPU Bill</title>
+      <link>https://kasdevtech.com/devops/cloudbolt-shows-kubernetes-pods-gpu-bill/</link>
+      <pubDate>Sat, 28 Nov 2026 21:13:14 +0000</pubDate>
+      
+      <guid>https://kasdevtech.com/devops/cloudbolt-shows-kubernetes-pods-gpu-bill/</guid>
+      <description>
+        
+          
+            CloudBolt, a tool for monitoring Kubernetes, is planning to introduce a feature that identifies which pods are using up the majority of GPU resources. This could help users optimize their cloud costs by identifying inefficient usage.
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Sakana AI’s CEO says its homegrown models are about more than Japan’s national security - TechCrunch: Azure Real-World Scenario Guide</title>
+      <link>https://kasdevtech.com/azure/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security-techcrunch-azu/</link>
+      <pubDate>Sat, 28 Nov 2026 21:12:28 +0000</pubDate>
+      
+      <guid>https://kasdevtech.com/azure/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security-techcrunch-azu/</guid>
+      <description>
+        
+          
+            Practical summary of the latest updates around Sakana AI’s CEO says its homegrown models are about more than Japan’s national security - TechCrunch, with implications for engineering teams.
+          
+          
+        
+      </description>
+    </item>
+    
     <item>
       <title>Vercel’s CEO thinks the next big AI speedup won’t come from smarter models - The New Stack: Azure Real-World Scenario Guide</title>
       <link>https://kasdevtech.com/azure/vercels-ceo-thinks-the-next-big-ai-speedup-wont-come-from-smarter-models-the-new-stack-azure-real-wo/</link>

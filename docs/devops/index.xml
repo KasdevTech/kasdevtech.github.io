@@ -7,7 +7,23 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <copyright>KASDEVTECH</copyright>
-    <lastBuildDate>Thu, 19 Nov 2026 21:47:06 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/devops/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 28 Nov 2026 21:13:14 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/devops/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>CloudBolt Wants to Show Which Kubernetes Pods Run Up the GPU Bill</title>
+      <link>https://kasdevtech.com/devops/cloudbolt-shows-kubernetes-pods-gpu-bill/</link>
+      <pubDate>Sat, 28 Nov 2026 21:13:14 +0000</pubDate>
+      
+      <guid>https://kasdevtech.com/devops/cloudbolt-shows-kubernetes-pods-gpu-bill/</guid>
+      <description>
+        
+          
+            CloudBolt, a tool for monitoring Kubernetes, is planning to introduce a feature that identifies which pods are using up the majority of GPU resources. This could help users optimize their cloud costs by identifying inefficient usage.
+          
+          
+        
+      </description>
+    </item>
+    
     <item>
       <title>Enterprise Live Migrations from Azure DevOps generally available: Platform Engineering Guide</title>
       <link>https://kasdevtech.com/devops/enterprise-live-migrations-from-azure-devops-generally-available-platform-engineering-guide/</link>

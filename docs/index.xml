@@ -7,7 +7,39 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <copyright>KASDEVTECH</copyright>
-    <lastBuildDate>Sat, 28 Nov 2026 21:13:14 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sun, 29 Nov 2026 21:27:38 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Three AI agents share one IAM role. Which one ran up the bill? - The New Stack: Azure Real-World Scenario Guide</title>
+      <link>https://kasdevtech.com/azure/three-ai-agents-share-one-iam-role-which-one-ran-up-the-bill-the-new-stack-azure-real-world-scenario/</link>
+      <pubDate>Sun, 29 Nov 2026 21:27:38 +0000</pubDate>
+      
+      <guid>https://kasdevtech.com/azure/three-ai-agents-share-one-iam-role-which-one-ran-up-the-bill-the-new-stack-azure-real-world-scenario/</guid>
+      <description>
+        
+          
+            Practical summary of the latest updates around Three AI agents share one IAM role. Which one ran up the bill? - The New Stack, with implications for engineering teams.
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Defending against ARTEX with Microsoft Perception - Microsoft</title>
+      <link>https://kasdevtech.com/azure/defending-against-artex-with-microsoft-perception/</link>
+      <pubDate>Sun, 29 Nov 2026 21:26:31 +0000</pubDate>
+      
+      <guid>https://kasdevtech.com/azure/defending-against-artex-with-microsoft-perception/</guid>
+      <description>
+        
+          
+            Microsoft Perception is a powerful tool for detecting and defending against ARTEX attacks.
+          
+          
+        
+      </description>
+    </item>
+    
     <item>
       <title>CloudBolt Wants to Show Which Kubernetes Pods Run Up the GPU Bill</title>
       <link>https://kasdevtech.com/devops/cloudbolt-shows-kubernetes-pods-gpu-bill/</link>

@@ -7,7 +7,23 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <copyright>KASDEVTECH</copyright>
-    <lastBuildDate>Sat, 28 Nov 2026 21:13:14 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/categories/devops/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 04 Dec 2026 21:43:46 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/categories/devops/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>GitHub Copilot server-to-server authentication is now generally available: Platform Engineering Guide</title>
+      <link>https://kasdevtech.com/devops/github-copilot-server-to-server-authentication-is-now-generally-available-platform-engineering-guide/</link>
+      <pubDate>Fri, 04 Dec 2026 21:43:46 +0000</pubDate>
+      
+      <guid>https://kasdevtech.com/devops/github-copilot-server-to-server-authentication-is-now-generally-available-platform-engineering-guide/</guid>
+      <description>
+        
+          
+            Practical summary of the latest updates around GitHub Copilot server-to-server authentication is now generally available, with implications for engineering teams.
+          
+          
+        
+      </description>
+    </item>
+    
     <item>
       <title>CloudBolt Wants to Show Which Kubernetes Pods Run Up the GPU Bill</title>
       <link>https://kasdevtech.com/devops/cloudbolt-shows-kubernetes-pods-gpu-bill/</link>

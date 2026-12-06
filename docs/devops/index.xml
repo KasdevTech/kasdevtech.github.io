@@ -7,7 +7,23 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <copyright>KASDEVTECH</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 21:43:46 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/devops/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sun, 06 Dec 2026 21:28:09 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/devops/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing - infoq.com: Platform Engineering Guide</title>
+      <link>https://kasdevtech.com/devops/datadog-open-sources-pg-proxy-to-unify-postgresql-pooling-and-routing-infoqcom-platform-engineering/</link>
+      <pubDate>Sun, 06 Dec 2026 21:28:09 +0000</pubDate>
+      
+      <guid>https://kasdevtech.com/devops/datadog-open-sources-pg-proxy-to-unify-postgresql-pooling-and-routing-infoqcom-platform-engineering/</guid>
+      <description>
+        
+          
+            Practical summary of the latest updates around Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing - infoq.com, with implications for engineering teams.
+          
+          
+        
+      </description>
+    </item>
+    
     <item>
       <title>GitHub Copilot server-to-server authentication is now generally available: Platform Engineering Guide</title>
       <link>https://kasdevtech.com/devops/github-copilot-server-to-server-authentication-is-now-generally-available-platform-engineering-guide/</link>

@@ -7,7 +7,39 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <copyright>KASDEVTECH</copyright>
-    <lastBuildDate>Sat, 05 Dec 2026 21:28:08 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/categories/cloud/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sun, 06 Dec 2026 21:28:09 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/categories/cloud/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing - infoq.com: Platform Engineering Guide</title>
+      <link>https://kasdevtech.com/devops/datadog-open-sources-pg-proxy-to-unify-postgresql-pooling-and-routing-infoqcom-platform-engineering/</link>
+      <pubDate>Sun, 06 Dec 2026 21:28:09 +0000</pubDate>
+      
+      <guid>https://kasdevtech.com/devops/datadog-open-sources-pg-proxy-to-unify-postgresql-pooling-and-routing-infoqcom-platform-engineering/</guid>
+      <description>
+        
+          
+            Practical summary of the latest updates around Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing - infoq.com, with implications for engineering teams.
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Apple could build an App Store for AI agents - The Verge: Azure Real-World Scenario Guide</title>
+      <link>https://kasdevtech.com/azure/apple-could-build-an-app-store-for-ai-agents-the-verge-azure-real-world-scenario-guide/</link>
+      <pubDate>Sun, 06 Dec 2026 21:27:41 +0000</pubDate>
+      
+      <guid>https://kasdevtech.com/azure/apple-could-build-an-app-store-for-ai-agents-the-verge-azure-real-world-scenario-guide/</guid>
+      <description>
+        
+          
+            Practical summary of the latest updates around Apple could build an App Store for AI agents - The Verge, with implications for engineering teams.
+          
+          
+        
+      </description>
+    </item>
+    
     <item>
       <title>Expanding AI access for California’s public servants: AI Implementation Guide</title>
       <link>https://kasdevtech.com/ai/expanding-ai-access-for-californias-public-servants-ai-implementation-guide/</link>

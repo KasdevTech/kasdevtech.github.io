@@ -2,38 +2,44 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://kasdevtech.com/categories/</loc>
+    <lastmod>2026-12-06T21:28:09+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/categories/cloud/</loc>
+    <lastmod>2026-12-06T21:28:09+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/devops/datadog-open-sources-pg-proxy-to-unify-postgresql-pooling-and-routing-infoqcom-platform-engineering/</loc>
+    <lastmod>2026-12-06T21:28:09+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/categories/devops/</loc>
+    <lastmod>2026-12-06T21:28:09+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/devops/</loc>
+    <lastmod>2026-12-06T21:28:09+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/</loc>
+    <lastmod>2026-12-06T21:28:09+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/azure/apple-could-build-an-app-store-for-ai-agents-the-verge-azure-real-world-scenario-guide/</loc>
+    <lastmod>2026-12-06T21:27:41+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/azure/</loc>
+    <lastmod>2026-12-06T21:27:41+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/categories/azure/</loc>
+    <lastmod>2026-12-06T21:27:41+00:00</lastmod>
+  </url><url>
     <loc>https://kasdevtech.com/ai/</loc>
     <lastmod>2026-12-05T21:28:08+00:00</lastmod>
   </url><url>
     <loc>https://kasdevtech.com/categories/ai/</loc>
     <lastmod>2026-12-05T21:28:08+00:00</lastmod>
   </url><url>
-    <loc>https://kasdevtech.com/categories/</loc>
-    <lastmod>2026-12-05T21:28:08+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/categories/cloud/</loc>
-    <lastmod>2026-12-05T21:28:08+00:00</lastmod>
-  </url><url>
     <loc>https://kasdevtech.com/ai/expanding-ai-access-for-californias-public-servants-ai-implementation-guide/</loc>
     <lastmod>2026-12-05T21:28:08+00:00</lastmod>
   </url><url>
-    <loc>https://kasdevtech.com/</loc>
-    <lastmod>2026-12-05T21:28:08+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/azure/</loc>
-    <lastmod>2026-12-05T21:26:49+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/categories/azure/</loc>
-    <lastmod>2026-12-05T21:26:49+00:00</lastmod>
-  </url><url>
     <loc>https://kasdevtech.com/azure/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat-techcrunch/</loc>
     <lastmod>2026-12-05T21:26:49+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/categories/devops/</loc>
-    <lastmod>2026-12-04T21:43:46+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/devops/</loc>
-    <lastmod>2026-12-04T21:43:46+00:00</lastmod>
   </url><url>
     <loc>https://kasdevtech.com/devops/github-copilot-server-to-server-authentication-is-now-generally-available-platform-engineering-guide/</loc>
     <lastmod>2026-12-04T21:43:46+00:00</lastmod>

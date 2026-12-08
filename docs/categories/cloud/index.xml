@@ -7,7 +7,39 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <copyright>KASDEVTECH</copyright>
-    <lastBuildDate>Sun, 06 Dec 2026 21:28:09 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/categories/cloud/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 08 Dec 2026 03:13:07 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/categories/cloud/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>How Telia scales team-owned AI agents on Amazon Bedrock AgentCore: AI Implementation Guide</title>
+      <link>https://kasdevtech.com/ai/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore-ai-implementation-guide/</link>
+      <pubDate>Tue, 08 Dec 2026 03:13:07 +0000</pubDate>
+      
+      <guid>https://kasdevtech.com/ai/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore-ai-implementation-guide/</guid>
+      <description>
+        
+          
+            Practical summary of the latest updates around How Telia scales team-owned AI agents on Amazon Bedrock AgentCore, with implications for engineering teams.
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Introducing Agent Tokenomics Framework: govern and optimize agentic AI costs on Amazon Bedrock AgentCore - Amazon Web Services (AWS): Azure Real-World Scenario Guide</title>
+      <link>https://kasdevtech.com/azure/introducing-agent-tokenomics-framework-govern-and-optimize-agentic-ai-costs-on-amazon-bedrock-agentc/</link>
+      <pubDate>Tue, 08 Dec 2026 03:10:23 +0000</pubDate>
+      
+      <guid>https://kasdevtech.com/azure/introducing-agent-tokenomics-framework-govern-and-optimize-agentic-ai-costs-on-amazon-bedrock-agentc/</guid>
+      <description>
+        
+          
+            Practical summary of the latest updates around Introducing Agent Tokenomics Framework: govern and optimize agentic AI costs on Amazon Bedrock AgentCore - Amazon Web Services (AWS), with implications for engineering teams
+          
+          
+        
+      </description>
+    </item>
+    
     <item>
       <title>Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing - infoq.com: Platform Engineering Guide</title>
       <link>https://kasdevtech.com/devops/datadog-open-sources-pg-proxy-to-unify-postgresql-pooling-and-routing-infoqcom-platform-engineering/</link>

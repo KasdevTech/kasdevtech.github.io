@@ -7,7 +7,23 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <copyright>KASDEVTECH</copyright>
-    <lastBuildDate>Thu, 10 Dec 2026 04:27:55 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/ai/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 11 Dec 2026 06:50:53 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/ai/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Building Conversational Voice Agents with WebRTC and Amazon IVS</title>
+      <link>https://kasdevtech.com/ai/web-rtc-amazon-ivs/</link>
+      <pubDate>Fri, 11 Dec 2026 06:50:53 +0000</pubDate>
+      
+      <guid>https://kasdevtech.com/ai/web-rtc-amazon-ivs/</guid>
+      <description>
+        
+          
+            Discover how to create conversational voice agents using WebRTC and Amazon IVS Real-Time Streaming, enabling low-latency, real-time conversations.
+          
+          
+        
+      </description>
+    </item>
+    
     <item>
       <title>How Mazda and OpenAI are rethinking automotive design with Astra: AI Implementation Guide</title>
       <link>https://kasdevtech.com/ai/how-mazda-and-openai-are-rethinking-automotive-design-with-astra-ai-implementation-guide/</link>

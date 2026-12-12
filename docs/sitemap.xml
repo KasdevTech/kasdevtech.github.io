@@ -2,6 +2,33 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://kasdevtech.com/categories/</loc>
+    <lastmod>2026-12-12T06:43:34+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/categories/cloud/</loc>
+    <lastmod>2026-12-12T06:43:34+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/categories/devops/</loc>
+    <lastmod>2026-12-12T06:43:34+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/devops/</loc>
+    <lastmod>2026-12-12T06:43:34+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/devops/gpt-63-astra-in-github-copilot-platform-engineering-guide/</loc>
+    <lastmod>2026-12-12T06:43:34+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/</loc>
+    <lastmod>2026-12-12T06:43:34+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/azure/</loc>
+    <lastmod>2026-12-12T06:42:03+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/categories/azure/</loc>
+    <lastmod>2026-12-12T06:42:03+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/azure/cerebrium-scales-production-ai-for-any-company-on-aws-amazon-web-services-amazon-web-services-aws-az/</loc>
+    <lastmod>2026-12-12T06:42:03+00:00</lastmod>
+  </url><url>
     <loc>https://kasdevtech.com/ai/</loc>
     <lastmod>2026-12-11T06:50:53+00:00</lastmod>
   </url><url>
@@ -10,21 +37,6 @@
   </url><url>
     <loc>https://kasdevtech.com/ai/web-rtc-amazon-ivs/</loc>
     <lastmod>2026-12-11T06:50:53+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/categories/</loc>
-    <lastmod>2026-12-11T06:50:53+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/categories/cloud/</loc>
-    <lastmod>2026-12-11T06:50:53+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/</loc>
-    <lastmod>2026-12-11T06:50:53+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/azure/</loc>
-    <lastmod>2026-12-11T06:48:41+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/categories/azure/</loc>
-    <lastmod>2026-12-11T06:48:41+00:00</lastmod>
   </url><url>
     <loc>https://kasdevtech.com/azure/introducing-security-architect-agent-for-aws-an-mcp-server-for-aws-sra-alignment-amazon-web-services/</loc>
     <lastmod>2026-12-11T06:48:41+00:00</lastmod>
@@ -48,12 +60,6 @@
     <lastmod>2026-12-08T03:10:23+00:00</lastmod>
   </url><url>
     <loc>https://kasdevtech.com/devops/datadog-open-sources-pg-proxy-to-unify-postgresql-pooling-and-routing-infoqcom-platform-engineering/</loc>
-    <lastmod>2026-12-06T21:28:09+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/categories/devops/</loc>
-    <lastmod>2026-12-06T21:28:09+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/devops/</loc>
     <lastmod>2026-12-06T21:28:09+00:00</lastmod>
   </url><url>
     <loc>https://kasdevtech.com/azure/apple-could-build-an-app-store-for-ai-agents-the-verge-azure-real-world-scenario-guide/</loc>

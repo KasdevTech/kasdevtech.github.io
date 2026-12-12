@@ -7,7 +7,39 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <copyright>KASDEVTECH</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 06:50:53 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/categories/cloud/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 12 Dec 2026 06:43:34 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/categories/cloud/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>GPT-6.3 Astra in GitHub Copilot: Platform Engineering Guide</title>
+      <link>https://kasdevtech.com/devops/gpt-63-astra-in-github-copilot-platform-engineering-guide/</link>
+      <pubDate>Sat, 12 Dec 2026 06:43:34 +0000</pubDate>
+      
+      <guid>https://kasdevtech.com/devops/gpt-63-astra-in-github-copilot-platform-engineering-guide/</guid>
+      <description>
+        
+          
+            Practical summary of the latest updates around GPT-6.3 Astra in GitHub Copilot, with implications for engineering teams.
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Cerebrium Scales Production AI for Any Company on AWS | Amazon Web Services - Amazon Web Services (AWS): Azure Real-World Scenario Guide</title>
+      <link>https://kasdevtech.com/azure/cerebrium-scales-production-ai-for-any-company-on-aws-amazon-web-services-amazon-web-services-aws-az/</link>
+      <pubDate>Sat, 12 Dec 2026 06:42:03 +0000</pubDate>
+      
+      <guid>https://kasdevtech.com/azure/cerebrium-scales-production-ai-for-any-company-on-aws-amazon-web-services-amazon-web-services-aws-az/</guid>
+      <description>
+        
+          
+            Practical summary of the latest updates around Cerebrium Scales Production AI for Any Company on AWS | Amazon Web Services - Amazon Web Services (AWS), with implications for engineering teams.
+          
+          
+        
+      </description>
+    </item>
+    
     <item>
       <title>Building Conversational Voice Agents with WebRTC and Amazon IVS</title>
       <link>https://kasdevtech.com/ai/web-rtc-amazon-ivs/</link>

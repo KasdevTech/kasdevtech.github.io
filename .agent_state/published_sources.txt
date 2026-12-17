@@ -154,6 +154,7 @@ https://azure.microsoft.com/en-us/blog/the-economics-of-agent-optimization-four-
 https://azure.microsoft.com/en-us/blog/the-performance-dividend-optimizing-postgresql-on-azure-directly-in-visual-studio-code/
 https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/
 https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/
+https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/
 https://blog.langchain.com/arcade-dev-tools-now-in-langsmith-fleet/
 https://blog.langchain.com/deep-agents-deploy-an-open-alternative-to-claude-managed-agents/
 https://blog.langchain.com/march-2026-langchain-newsletter/

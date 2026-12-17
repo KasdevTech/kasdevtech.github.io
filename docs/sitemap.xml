@@ -2,29 +2,41 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://kasdevtech.com/categories/</loc>
+    <lastmod>2026-12-17T18:40:42+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/categories/cloud/</loc>
+    <lastmod>2026-12-17T18:40:42+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/categories/devops/</loc>
+    <lastmod>2026-12-17T18:40:42+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/devops/</loc>
+    <lastmod>2026-12-17T18:40:42+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/</loc>
+    <lastmod>2026-12-17T18:40:42+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/devops/secret-risk-assessments-now-show-enterprise-public-leaks-platform-engineering-guide/</loc>
+    <lastmod>2026-12-17T18:40:42+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/azure/</loc>
+    <lastmod>2026-12-17T18:38:07+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/categories/azure/</loc>
+    <lastmod>2026-12-17T18:38:07+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/azure/when-propaganda-becomes-entertainment-how-ai-is-changing-foreign-influence-operations-the-official-m/</loc>
+    <lastmod>2026-12-17T18:38:07+00:00</lastmod>
+  </url><url>
     <loc>https://kasdevtech.com/ai/</loc>
     <lastmod>2026-12-16T21:54:13+00:00</lastmod>
   </url><url>
     <loc>https://kasdevtech.com/categories/ai/</loc>
     <lastmod>2026-12-16T21:54:13+00:00</lastmod>
   </url><url>
-    <loc>https://kasdevtech.com/categories/</loc>
-    <lastmod>2026-12-16T21:54:13+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/categories/cloud/</loc>
-    <lastmod>2026-12-16T21:54:13+00:00</lastmod>
-  </url><url>
     <loc>https://kasdevtech.com/ai/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock-ai-implementation-guide/</loc>
     <lastmod>2026-12-16T21:54:13+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/</loc>
-    <lastmod>2026-12-16T21:54:13+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/azure/</loc>
-    <lastmod>2026-12-16T21:53:46+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/categories/azure/</loc>
-    <lastmod>2026-12-16T21:53:46+00:00</lastmod>
   </url><url>
     <loc>https://kasdevtech.com/azure/defending-retail-operations-against-machine-speed-agentic-intrusions-google-cloud-azure-real-world-s/</loc>
     <lastmod>2026-12-16T21:53:46+00:00</lastmod>
@@ -52,12 +64,6 @@
   </url><url>
     <loc>https://kasdevtech.com/azure/all-the-drama-around-ais-takeover-of-mathematics-the-verge-azure-real-world-scenario-guide/</loc>
     <lastmod>2026-12-13T05:22:13+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/categories/devops/</loc>
-    <lastmod>2026-12-12T06:43:34+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/devops/</loc>
-    <lastmod>2026-12-12T06:43:34+00:00</lastmod>
   </url><url>
     <loc>https://kasdevtech.com/devops/gpt-63-astra-in-github-copilot-platform-engineering-guide/</loc>
     <lastmod>2026-12-12T06:43:34+00:00</lastmod>

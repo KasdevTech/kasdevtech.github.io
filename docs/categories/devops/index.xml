@@ -7,7 +7,23 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <copyright>KASDEVTECH</copyright>
-    <lastBuildDate>Sat, 12 Dec 2026 06:43:34 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/categories/devops/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 17 Dec 2026 18:40:42 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/categories/devops/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Secret risk assessments now show enterprise public leaks: Platform Engineering Guide</title>
+      <link>https://kasdevtech.com/devops/secret-risk-assessments-now-show-enterprise-public-leaks-platform-engineering-guide/</link>
+      <pubDate>Thu, 17 Dec 2026 18:40:42 +0000</pubDate>
+      
+      <guid>https://kasdevtech.com/devops/secret-risk-assessments-now-show-enterprise-public-leaks-platform-engineering-guide/</guid>
+      <description>
+        
+          
+            Practical summary of the latest updates around Secret risk assessments now show enterprise public leaks, with implications for engineering teams.
+          
+          
+        
+      </description>
+    </item>
+    
     <item>
       <title>GPT-6.3 Astra in GitHub Copilot: Platform Engineering Guide</title>
       <link>https://kasdevtech.com/devops/gpt-63-astra-in-github-copilot-platform-engineering-guide/</link>

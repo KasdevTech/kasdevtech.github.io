@@ -2,11 +2,32 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://kasdevtech.com/ai/</loc>
+    <lastmod>2026-12-18T18:18:26+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/categories/ai/</loc>
+    <lastmod>2026-12-18T18:18:26+00:00</lastmod>
+  </url><url>
     <loc>https://kasdevtech.com/categories/</loc>
-    <lastmod>2026-12-17T18:40:42+00:00</lastmod>
+    <lastmod>2026-12-18T18:18:26+00:00</lastmod>
   </url><url>
     <loc>https://kasdevtech.com/categories/cloud/</loc>
-    <lastmod>2026-12-17T18:40:42+00:00</lastmod>
+    <lastmod>2026-12-18T18:18:26+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/</loc>
+    <lastmod>2026-12-18T18:18:26+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/ai/where-to-split-large-models-across-gpu-nodes-part-1-training-ai-implementation-guide/</loc>
+    <lastmod>2026-12-18T18:18:26+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/azure/</loc>
+    <lastmod>2026-12-18T18:17:26+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/categories/azure/</loc>
+    <lastmod>2026-12-18T18:17:26+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/azure/qcon-ai-ny-2026-when-software-becomes-a-user-identity-and-authorization-for-agents-in-production-inf/</loc>
+    <lastmod>2026-12-18T18:17:26+00:00</lastmod>
   </url><url>
     <loc>https://kasdevtech.com/categories/devops/</loc>
     <lastmod>2026-12-17T18:40:42+00:00</lastmod>
@@ -14,26 +35,11 @@
     <loc>https://kasdevtech.com/devops/</loc>
     <lastmod>2026-12-17T18:40:42+00:00</lastmod>
   </url><url>
-    <loc>https://kasdevtech.com/</loc>
-    <lastmod>2026-12-17T18:40:42+00:00</lastmod>
-  </url><url>
     <loc>https://kasdevtech.com/devops/secret-risk-assessments-now-show-enterprise-public-leaks-platform-engineering-guide/</loc>
     <lastmod>2026-12-17T18:40:42+00:00</lastmod>
   </url><url>
-    <loc>https://kasdevtech.com/azure/</loc>
-    <lastmod>2026-12-17T18:38:07+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/categories/azure/</loc>
-    <lastmod>2026-12-17T18:38:07+00:00</lastmod>
-  </url><url>
     <loc>https://kasdevtech.com/azure/when-propaganda-becomes-entertainment-how-ai-is-changing-foreign-influence-operations-the-official-m/</loc>
     <lastmod>2026-12-17T18:38:07+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/ai/</loc>
-    <lastmod>2026-12-16T21:54:13+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/categories/ai/</loc>
-    <lastmod>2026-12-16T21:54:13+00:00</lastmod>
   </url><url>
     <loc>https://kasdevtech.com/ai/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock-ai-implementation-guide/</loc>
     <lastmod>2026-12-16T21:54:13+00:00</lastmod>

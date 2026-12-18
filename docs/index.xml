@@ -7,7 +7,39 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <copyright>KASDEVTECH</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 18:40:42 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 18 Dec 2026 18:18:26 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Where to split large models across GPU nodes, Part 1: Training: AI Implementation Guide</title>
+      <link>https://kasdevtech.com/ai/where-to-split-large-models-across-gpu-nodes-part-1-training-ai-implementation-guide/</link>
+      <pubDate>Fri, 18 Dec 2026 18:18:26 +0000</pubDate>
+      
+      <guid>https://kasdevtech.com/ai/where-to-split-large-models-across-gpu-nodes-part-1-training-ai-implementation-guide/</guid>
+      <description>
+        
+          
+            Practical summary of the latest updates around Where to split large models across GPU nodes, Part 1: Training, with implications for engineering teams.
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production - infoq.com: Azure Real-World Scenario Guide</title>
+      <link>https://kasdevtech.com/azure/qcon-ai-ny-2026-when-software-becomes-a-user-identity-and-authorization-for-agents-in-production-inf/</link>
+      <pubDate>Fri, 18 Dec 2026 18:17:26 +0000</pubDate>
+      
+      <guid>https://kasdevtech.com/azure/qcon-ai-ny-2026-when-software-becomes-a-user-identity-and-authorization-for-agents-in-production-inf/</guid>
+      <description>
+        
+          
+            Practical summary of the latest updates around QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production - infoq.com, with implications for engineering teams.
+          
+          
+        
+      </description>
+    </item>
+    
     <item>
       <title>Secret risk assessments now show enterprise public leaks: Platform Engineering Guide</title>
       <link>https://kasdevtech.com/devops/secret-risk-assessments-now-show-enterprise-public-leaks-platform-engineering-guide/</link>

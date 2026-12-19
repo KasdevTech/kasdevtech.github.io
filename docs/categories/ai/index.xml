@@ -7,7 +7,23 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <copyright>KASDEVTECH</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 18:18:26 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/categories/ai/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 19 Dec 2026 17:52:13 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/categories/ai/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Set numeric targets in Amazon SageMaker AI inference recommendations: AI Implementation Guide</title>
+      <link>https://kasdevtech.com/ai/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations-ai-implementation-guide/</link>
+      <pubDate>Sat, 19 Dec 2026 17:52:13 +0000</pubDate>
+      
+      <guid>https://kasdevtech.com/ai/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations-ai-implementation-guide/</guid>
+      <description>
+        
+          
+            Practical summary of the latest updates around Set numeric targets in Amazon SageMaker AI inference recommendations, with implications for engineering teams.
+          
+          
+        
+      </description>
+    </item>
+    
     <item>
       <title>Where to split large models across GPU nodes, Part 1: Training: AI Implementation Guide</title>
       <link>https://kasdevtech.com/ai/where-to-split-large-models-across-gpu-nodes-part-1-training-ai-implementation-guide/</link>

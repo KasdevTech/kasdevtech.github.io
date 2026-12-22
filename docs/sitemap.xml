@@ -2,29 +2,41 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://kasdevtech.com/categories/</loc>
+    <lastmod>2026-12-22T20:01:17+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/devops/claude-opus-56-and-claude-sonnet-56-in-github-copilot-platform-engineering-guide/</loc>
+    <lastmod>2026-12-22T20:01:17+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/categories/cloud/</loc>
+    <lastmod>2026-12-22T20:01:17+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/categories/devops/</loc>
+    <lastmod>2026-12-22T20:01:17+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/devops/</loc>
+    <lastmod>2026-12-22T20:01:17+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/</loc>
+    <lastmod>2026-12-22T20:01:17+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/azure/</loc>
+    <lastmod>2026-12-22T20:00:37+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/categories/azure/</loc>
+    <lastmod>2026-12-22T20:00:37+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/azure/working-around-monitors-with-cot-control-anthropic-alignment-blog-azure-real-world-scenario-guide/</loc>
+    <lastmod>2026-12-22T20:00:37+00:00</lastmod>
+  </url><url>
     <loc>https://kasdevtech.com/ai/</loc>
     <lastmod>2026-12-21T21:56:05+00:00</lastmod>
   </url><url>
     <loc>https://kasdevtech.com/categories/ai/</loc>
     <lastmod>2026-12-21T21:56:05+00:00</lastmod>
   </url><url>
-    <loc>https://kasdevtech.com/categories/</loc>
-    <lastmod>2026-12-21T21:56:05+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/categories/cloud/</loc>
-    <lastmod>2026-12-21T21:56:05+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/</loc>
-    <lastmod>2026-12-21T21:56:05+00:00</lastmod>
-  </url><url>
     <loc>https://kasdevtech.com/ai/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore-ai-implementation-guide/</loc>
     <lastmod>2026-12-21T21:56:05+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/azure/</loc>
-    <lastmod>2026-12-21T21:51:52+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/categories/azure/</loc>
-    <lastmod>2026-12-21T21:51:52+00:00</lastmod>
   </url><url>
     <loc>https://kasdevtech.com/azure/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore-amazon-web-services-amazon-web-serv/</loc>
     <lastmod>2026-12-21T21:51:52+00:00</lastmod>
@@ -46,12 +58,6 @@
   </url><url>
     <loc>https://kasdevtech.com/azure/qcon-ai-ny-2026-when-software-becomes-a-user-identity-and-authorization-for-agents-in-production-inf/</loc>
     <lastmod>2026-12-18T18:17:26+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/categories/devops/</loc>
-    <lastmod>2026-12-17T18:40:42+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/devops/</loc>
-    <lastmod>2026-12-17T18:40:42+00:00</lastmod>
   </url><url>
     <loc>https://kasdevtech.com/devops/secret-risk-assessments-now-show-enterprise-public-leaks-platform-engineering-guide/</loc>
     <lastmod>2026-12-17T18:40:42+00:00</lastmod>

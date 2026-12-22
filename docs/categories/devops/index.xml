@@ -7,7 +7,23 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <copyright>KASDEVTECH</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 18:40:42 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/categories/devops/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 22 Dec 2026 20:01:17 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/categories/devops/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot: Platform Engineering Guide</title>
+      <link>https://kasdevtech.com/devops/claude-opus-56-and-claude-sonnet-56-in-github-copilot-platform-engineering-guide/</link>
+      <pubDate>Tue, 22 Dec 2026 20:01:17 +0000</pubDate>
+      
+      <guid>https://kasdevtech.com/devops/claude-opus-56-and-claude-sonnet-56-in-github-copilot-platform-engineering-guide/</guid>
+      <description>
+        
+          
+            Practical summary of the latest updates around Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot, with implications for engineering teams.
+          
+          
+        
+      </description>
+    </item>
+    
     <item>
       <title>Secret risk assessments now show enterprise public leaks: Platform Engineering Guide</title>
       <link>https://kasdevtech.com/devops/secret-risk-assessments-now-show-enterprise-public-leaks-platform-engineering-guide/</link>

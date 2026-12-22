@@ -7,7 +7,39 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <copyright>KASDEVTECH</copyright>
-    <lastBuildDate>Mon, 21 Dec 2026 21:56:05 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/categories/cloud/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 22 Dec 2026 20:01:17 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/categories/cloud/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot: Platform Engineering Guide</title>
+      <link>https://kasdevtech.com/devops/claude-opus-56-and-claude-sonnet-56-in-github-copilot-platform-engineering-guide/</link>
+      <pubDate>Tue, 22 Dec 2026 20:01:17 +0000</pubDate>
+      
+      <guid>https://kasdevtech.com/devops/claude-opus-56-and-claude-sonnet-56-in-github-copilot-platform-engineering-guide/</guid>
+      <description>
+        
+          
+            Practical summary of the latest updates around Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot, with implications for engineering teams.
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Working around monitors with CoT control - Anthropic Alignment Blog: Azure Real-World Scenario Guide</title>
+      <link>https://kasdevtech.com/azure/working-around-monitors-with-cot-control-anthropic-alignment-blog-azure-real-world-scenario-guide/</link>
+      <pubDate>Tue, 22 Dec 2026 20:00:37 +0000</pubDate>
+      
+      <guid>https://kasdevtech.com/azure/working-around-monitors-with-cot-control-anthropic-alignment-blog-azure-real-world-scenario-guide/</guid>
+      <description>
+        
+          
+            Practical summary of the latest updates around Working around monitors with CoT control - Anthropic Alignment Blog, with implications for engineering teams.
+          
+          
+        
+      </description>
+    </item>
+    
     <item>
       <title>Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore: AI Implementation Guide</title>
       <link>https://kasdevtech.com/ai/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore-ai-implementation-guide/</link>

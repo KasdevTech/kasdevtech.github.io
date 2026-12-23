@@ -7,7 +7,39 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <copyright>KASDEVTECH</copyright>
-    <lastBuildDate>Tue, 22 Dec 2026 20:01:17 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 23 Dec 2026 19:42:22 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Building Agentic Workflows for In-House Legal Teams with AWS Quick and Harvey</title>
+      <link>https://kasdevtech.com/ai/build-agentic-workflows-aws-quick-harvey/</link>
+      <pubDate>Wed, 23 Dec 2026 19:42:22 +0000</pubDate>
+      
+      <guid>https://kasdevtech.com/ai/build-agentic-workflows-aws-quick-harvey/</guid>
+      <description>
+        
+          
+            In this post, we explore how in-house legal teams can leverage AWS Quick and Harvey to create agentic workflows. We demonstrate two agentic workflows: a cross-border tax memo and a clause review across agreements. The process is saved as a reusable Skill, streamlining the legal team&#39;s workflow.
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Palo Alto Networks to acquire Terra Security to tackle AI security threats - TechCrunch: Azure Real-World Scenario Guide</title>
+      <link>https://kasdevtech.com/azure/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats-techcrunch-azure-real-wor/</link>
+      <pubDate>Wed, 23 Dec 2026 19:41:55 +0000</pubDate>
+      
+      <guid>https://kasdevtech.com/azure/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats-techcrunch-azure-real-wor/</guid>
+      <description>
+        
+          
+            Practical summary of the latest updates around Palo Alto Networks to acquire Terra Security to tackle AI security threats - TechCrunch, with implications for engineering teams.
+          
+          
+        
+      </description>
+    </item>
+    
     <item>
       <title>Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot: Platform Engineering Guide</title>
       <link>https://kasdevtech.com/devops/claude-opus-56-and-claude-sonnet-56-in-github-copilot-platform-engineering-guide/</link>

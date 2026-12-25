@@ -161,6 +161,7 @@ https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-aut
 https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/
 https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/
 https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/
+https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/
 https://blog.langchain.com/arcade-dev-tools-now-in-langsmith-fleet/
 https://blog.langchain.com/deep-agents-deploy-an-open-alternative-to-claude-managed-agents/
 https://blog.langchain.com/march-2026-langchain-newsletter/

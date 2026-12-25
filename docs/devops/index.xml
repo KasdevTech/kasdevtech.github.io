@@ -7,7 +7,23 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <copyright>KASDEVTECH</copyright>
-    <lastBuildDate>Tue, 22 Dec 2026 20:01:17 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/devops/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 25 Dec 2026 19:28:35 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/devops/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Automations cron trigger and more in Copilot for JetBrains: Platform Engineering Guide</title>
+      <link>https://kasdevtech.com/devops/automations-cron-trigger-and-more-in-copilot-for-jetbrains-platform-engineering-guide/</link>
+      <pubDate>Fri, 25 Dec 2026 19:28:35 +0000</pubDate>
+      
+      <guid>https://kasdevtech.com/devops/automations-cron-trigger-and-more-in-copilot-for-jetbrains-platform-engineering-guide/</guid>
+      <description>
+        
+          
+            Practical summary of the latest updates around Automations cron trigger and more in Copilot for JetBrains, with implications for engineering teams.
+          
+          
+        
+      </description>
+    </item>
+    
     <item>
       <title>Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot: Platform Engineering Guide</title>
       <link>https://kasdevtech.com/devops/claude-opus-56-and-claude-sonnet-56-in-github-copilot-platform-engineering-guide/</link>

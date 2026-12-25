@@ -2,29 +2,41 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://kasdevtech.com/devops/automations-cron-trigger-and-more-in-copilot-for-jetbrains-platform-engineering-guide/</loc>
+    <lastmod>2026-12-25T19:28:35+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/categories/</loc>
+    <lastmod>2026-12-25T19:28:35+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/categories/cloud/</loc>
+    <lastmod>2026-12-25T19:28:35+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/categories/devops/</loc>
+    <lastmod>2026-12-25T19:28:35+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/devops/</loc>
+    <lastmod>2026-12-25T19:28:35+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/</loc>
+    <lastmod>2026-12-25T19:28:35+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/azure/</loc>
+    <lastmod>2026-12-25T19:27:36+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/categories/azure/</loc>
+    <lastmod>2026-12-25T19:27:36+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/azure/tim-unifies-7-pb-of-data-on-bigquery-and-turns-days-long-projects-into-minutes-long-tasks-google-clo/</loc>
+    <lastmod>2026-12-25T19:27:36+00:00</lastmod>
+  </url><url>
     <loc>https://kasdevtech.com/ai/</loc>
     <lastmod>2026-12-24T19:43:54+00:00</lastmod>
   </url><url>
     <loc>https://kasdevtech.com/categories/ai/</loc>
     <lastmod>2026-12-24T19:43:54+00:00</lastmod>
   </url><url>
-    <loc>https://kasdevtech.com/categories/</loc>
-    <lastmod>2026-12-24T19:43:54+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/categories/cloud/</loc>
-    <lastmod>2026-12-24T19:43:54+00:00</lastmod>
-  </url><url>
     <loc>https://kasdevtech.com/ai/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick-ai-implement/</loc>
     <lastmod>2026-12-24T19:43:54+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/</loc>
-    <lastmod>2026-12-24T19:43:54+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/azure/</loc>
-    <lastmod>2026-12-24T19:39:19+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/categories/azure/</loc>
-    <lastmod>2026-12-24T19:39:19+00:00</lastmod>
   </url><url>
     <loc>https://kasdevtech.com/azure/edtech-security-in-the-age-of-ai-whats-changing-and-what-to-do-about-it-amazon-web-services-azure-re/</loc>
     <lastmod>2026-12-24T19:39:19+00:00</lastmod>
@@ -36,12 +48,6 @@
     <lastmod>2026-12-23T19:41:55+00:00</lastmod>
   </url><url>
     <loc>https://kasdevtech.com/devops/claude-opus-56-and-claude-sonnet-56-in-github-copilot-platform-engineering-guide/</loc>
-    <lastmod>2026-12-22T20:01:17+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/categories/devops/</loc>
-    <lastmod>2026-12-22T20:01:17+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/devops/</loc>
     <lastmod>2026-12-22T20:01:17+00:00</lastmod>
   </url><url>
     <loc>https://kasdevtech.com/azure/working-around-monitors-with-cot-control-anthropic-alignment-blog-azure-real-world-scenario-guide/</loc>

@@ -7,7 +7,23 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <copyright>KASDEVTECH</copyright>
-    <lastBuildDate>Fri, 25 Dec 2026 19:28:35 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/devops/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sun, 27 Dec 2026 18:38:05 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/devops/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Secret scanning adds Anthropic and Baseten detectors: Platform Engineering Guide</title>
+      <link>https://kasdevtech.com/devops/secret-scanning-adds-anthropic-and-baseten-detectors-platform-engineering-guide/</link>
+      <pubDate>Sun, 27 Dec 2026 18:38:05 +0000</pubDate>
+      
+      <guid>https://kasdevtech.com/devops/secret-scanning-adds-anthropic-and-baseten-detectors-platform-engineering-guide/</guid>
+      <description>
+        
+          
+            Practical summary of the latest updates around Secret scanning adds Anthropic and Baseten detectors, with implications for engineering teams.
+          
+          
+        
+      </description>
+    </item>
+    
     <item>
       <title>Automations cron trigger and more in Copilot for JetBrains: Platform Engineering Guide</title>
       <link>https://kasdevtech.com/devops/automations-cron-trigger-and-more-in-copilot-for-jetbrains-platform-engineering-guide/</link>

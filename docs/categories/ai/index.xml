@@ -7,7 +7,23 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <copyright>KASDEVTECH</copyright>
-    <lastBuildDate>Thu, 24 Dec 2026 19:43:54 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/categories/ai/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 28 Dec 2026 23:32:32 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/categories/ai/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Introducing Amazon Bedrock Managed Agents for OpenAI (preview): AI Implementation Guide</title>
+      <link>https://kasdevtech.com/ai/introducing-amazon-bedrock-managed-agents-for-openai-preview-ai-implementation-guide/</link>
+      <pubDate>Mon, 28 Dec 2026 23:32:32 +0000</pubDate>
+      
+      <guid>https://kasdevtech.com/ai/introducing-amazon-bedrock-managed-agents-for-openai-preview-ai-implementation-guide/</guid>
+      <description>
+        
+          
+            Practical summary of the latest updates around Introducing Amazon Bedrock Managed Agents for OpenAI (preview), with implications for engineering teams.
+          
+          
+        
+      </description>
+    </item>
+    
     <item>
       <title>How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick: AI Implementation Guide</title>
       <link>https://kasdevtech.com/ai/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick-ai-implement/</link>

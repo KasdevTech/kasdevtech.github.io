@@ -2,38 +2,44 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://kasdevtech.com/categories/</loc>
+    <lastmod>2026-12-29T20:57:13+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/categories/cloud/</loc>
+    <lastmod>2026-12-29T20:57:13+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/categories/devops/</loc>
+    <lastmod>2026-12-29T20:57:13+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/devops/</loc>
+    <lastmod>2026-12-29T20:57:13+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/</loc>
+    <lastmod>2026-12-29T20:57:13+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/devops/should-you-still-roll-your-own-ai-sre-the-new-stack-platform-engineering-guide/</loc>
+    <lastmod>2026-12-29T20:57:13+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/azure/</loc>
+    <lastmod>2026-12-29T20:56:08+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/categories/azure/</loc>
+    <lastmod>2026-12-29T20:56:08+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/azure/opencode-27-changes-what-ai-agents-can-do-even-when-shell-access-is-blocked-the-new-stack-azure-real/</loc>
+    <lastmod>2026-12-29T20:56:08+00:00</lastmod>
+  </url><url>
     <loc>https://kasdevtech.com/ai/</loc>
     <lastmod>2026-12-28T23:32:32+00:00</lastmod>
   </url><url>
     <loc>https://kasdevtech.com/categories/ai/</loc>
     <lastmod>2026-12-28T23:32:32+00:00</lastmod>
   </url><url>
-    <loc>https://kasdevtech.com/categories/</loc>
-    <lastmod>2026-12-28T23:32:32+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/categories/cloud/</loc>
-    <lastmod>2026-12-28T23:32:32+00:00</lastmod>
-  </url><url>
     <loc>https://kasdevtech.com/ai/introducing-amazon-bedrock-managed-agents-for-openai-preview-ai-implementation-guide/</loc>
-    <lastmod>2026-12-28T23:32:32+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/</loc>
     <lastmod>2026-12-28T23:32:32+00:00</lastmod>
   </url><url>
     <loc>https://kasdevtech.com/azure/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch-techcrunch-azure-real-world-scenar/</loc>
     <lastmod>2026-12-28T23:31:14+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/azure/</loc>
-    <lastmod>2026-12-28T23:31:14+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/categories/azure/</loc>
-    <lastmod>2026-12-28T23:31:14+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/categories/devops/</loc>
-    <lastmod>2026-12-27T18:38:05+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/devops/</loc>
-    <lastmod>2026-12-27T18:38:05+00:00</lastmod>
   </url><url>
     <loc>https://kasdevtech.com/devops/secret-scanning-adds-anthropic-and-baseten-detectors-platform-engineering-guide/</loc>
     <lastmod>2026-12-27T18:38:05+00:00</lastmod>

@@ -7,7 +7,23 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <copyright>KASDEVTECH</copyright>
-    <lastBuildDate>Sun, 27 Dec 2026 18:38:05 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/categories/devops/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 29 Dec 2026 20:57:13 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/categories/devops/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Should you still roll your own AI SRE? - The New Stack: Platform Engineering Guide</title>
+      <link>https://kasdevtech.com/devops/should-you-still-roll-your-own-ai-sre-the-new-stack-platform-engineering-guide/</link>
+      <pubDate>Tue, 29 Dec 2026 20:57:13 +0000</pubDate>
+      
+      <guid>https://kasdevtech.com/devops/should-you-still-roll-your-own-ai-sre-the-new-stack-platform-engineering-guide/</guid>
+      <description>
+        
+          
+            Practical summary of the latest updates around Should you still roll your own AI SRE? - The New Stack, with implications for engineering teams.
+          
+          
+        
+      </description>
+    </item>
+    
     <item>
       <title>Secret scanning adds Anthropic and Baseten detectors: Platform Engineering Guide</title>
       <link>https://kasdevtech.com/devops/secret-scanning-adds-anthropic-and-baseten-detectors-platform-engineering-guide/</link>

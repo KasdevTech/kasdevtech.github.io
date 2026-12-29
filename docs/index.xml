@@ -7,7 +7,39 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <copyright>KASDEVTECH</copyright>
-    <lastBuildDate>Mon, 28 Dec 2026 23:32:32 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 29 Dec 2026 20:57:13 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Should you still roll your own AI SRE? - The New Stack: Platform Engineering Guide</title>
+      <link>https://kasdevtech.com/devops/should-you-still-roll-your-own-ai-sre-the-new-stack-platform-engineering-guide/</link>
+      <pubDate>Tue, 29 Dec 2026 20:57:13 +0000</pubDate>
+      
+      <guid>https://kasdevtech.com/devops/should-you-still-roll-your-own-ai-sre-the-new-stack-platform-engineering-guide/</guid>
+      <description>
+        
+          
+            Practical summary of the latest updates around Should you still roll your own AI SRE? - The New Stack, with implications for engineering teams.
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>OpenCode 2.7 changes what AI agents can do even when shell access is blocked - The New Stack: Azure Real-World Scenario Guide</title>
+      <link>https://kasdevtech.com/azure/opencode-27-changes-what-ai-agents-can-do-even-when-shell-access-is-blocked-the-new-stack-azure-real/</link>
+      <pubDate>Tue, 29 Dec 2026 20:56:08 +0000</pubDate>
+      
+      <guid>https://kasdevtech.com/azure/opencode-27-changes-what-ai-agents-can-do-even-when-shell-access-is-blocked-the-new-stack-azure-real/</guid>
+      <description>
+        
+          
+            Practical summary of the latest updates around OpenCode 2.7 changes what AI agents can do even when shell access is blocked - The New Stack, with implications for engineering teams.
+          
+          
+        
+      </description>
+    </item>
+    
     <item>
       <title>Introducing Amazon Bedrock Managed Agents for OpenAI (preview): AI Implementation Guide</title>
       <link>https://kasdevtech.com/ai/introducing-amazon-bedrock-managed-agents-for-openai-preview-ai-implementation-guide/</link>

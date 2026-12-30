@@ -7,7 +7,39 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <copyright>KASDEVTECH</copyright>
-    <lastBuildDate>Tue, 29 Dec 2026 20:57:13 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/categories/cloud/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 30 Dec 2026 23:50:21 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/categories/cloud/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore: AI Implementation Guide</title>
+      <link>https://kasdevtech.com/ai/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore-ai-implementation/</link>
+      <pubDate>Wed, 30 Dec 2026 23:50:21 +0000</pubDate>
+      
+      <guid>https://kasdevtech.com/ai/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore-ai-implementation/</guid>
+      <description>
+        
+          
+            Practical summary of the latest updates around No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore, with implications for engineering teams.
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>ByteDance patched a critical AI agent flaw six months ago. The fix never reached npm. - The New Stack: Azure Real-World Scenario Guide</title>
+      <link>https://kasdevtech.com/azure/bytedance-patched-a-critical-ai-agent-flaw-six-months-ago-the-fix-never-reached-npm-the-new-stack-az/</link>
+      <pubDate>Wed, 30 Dec 2026 23:49:10 +0000</pubDate>
+      
+      <guid>https://kasdevtech.com/azure/bytedance-patched-a-critical-ai-agent-flaw-six-months-ago-the-fix-never-reached-npm-the-new-stack-az/</guid>
+      <description>
+        
+          
+            Practical summary of the latest updates around ByteDance patched a critical AI agent flaw six months ago. The fix never reached npm. - The New Stack, with implications for engineering teams.
+          
+          
+        
+      </description>
+    </item>
+    
     <item>
       <title>Should you still roll your own AI SRE? - The New Stack: Platform Engineering Guide</title>
       <link>https://kasdevtech.com/devops/should-you-still-roll-your-own-ai-sre-the-new-stack-platform-engineering-guide/</link>

@@ -2,29 +2,41 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://kasdevtech.com/categories/</loc>
+    <lastmod>2027-01-01T21:04:11+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/categories/cloud/</loc>
+    <lastmod>2027-01-01T21:04:11+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/categories/devops/</loc>
+    <lastmod>2027-01-01T21:04:11+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/devops/</loc>
+    <lastmod>2027-01-01T21:04:11+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/</loc>
+    <lastmod>2027-01-01T21:04:11+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/devops/kubernetes-v138-reporting-node-drain-progress-platform-engineering-guide/</loc>
+    <lastmod>2027-01-01T21:04:11+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/azure/a-researcher-typed-hi-into-openais-codex-and-seven-private-credentials-left-his-computer-the-new-sta/</loc>
+    <lastmod>2027-01-01T21:03:09+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/azure/</loc>
+    <lastmod>2027-01-01T21:03:09+00:00</lastmod>
+  </url><url>
+    <loc>https://kasdevtech.com/categories/azure/</loc>
+    <lastmod>2027-01-01T21:03:09+00:00</lastmod>
+  </url><url>
     <loc>https://kasdevtech.com/ai/</loc>
     <lastmod>2026-12-31T20:44:40+00:00</lastmod>
   </url><url>
     <loc>https://kasdevtech.com/categories/ai/</loc>
     <lastmod>2026-12-31T20:44:40+00:00</lastmod>
   </url><url>
-    <loc>https://kasdevtech.com/categories/</loc>
-    <lastmod>2026-12-31T20:44:40+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/categories/cloud/</loc>
-    <lastmod>2026-12-31T20:44:40+00:00</lastmod>
-  </url><url>
     <loc>https://kasdevtech.com/ai/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore-ai-implementation-guide/</loc>
     <lastmod>2026-12-31T20:44:40+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/</loc>
-    <lastmod>2026-12-31T20:44:40+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/azure/</loc>
-    <lastmod>2026-12-31T20:43:17+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/categories/azure/</loc>
-    <lastmod>2026-12-31T20:43:17+00:00</lastmod>
   </url><url>
     <loc>https://kasdevtech.com/azure/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore-amazon/</loc>
     <lastmod>2026-12-31T20:43:17+00:00</lastmod>
@@ -34,12 +46,6 @@
   </url><url>
     <loc>https://kasdevtech.com/azure/bytedance-patched-a-critical-ai-agent-flaw-six-months-ago-the-fix-never-reached-npm-the-new-stack-az/</loc>
     <lastmod>2026-12-30T23:49:10+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/categories/devops/</loc>
-    <lastmod>2026-12-29T20:57:13+00:00</lastmod>
-  </url><url>
-    <loc>https://kasdevtech.com/devops/</loc>
-    <lastmod>2026-12-29T20:57:13+00:00</lastmod>
   </url><url>
     <loc>https://kasdevtech.com/devops/should-you-still-roll-your-own-ai-sre-the-new-stack-platform-engineering-guide/</loc>
     <lastmod>2026-12-29T20:57:13+00:00</lastmod>

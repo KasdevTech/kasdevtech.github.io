@@ -7,7 +7,39 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <copyright>KASDEVTECH</copyright>
-    <lastBuildDate>Thu, 31 Dec 2026 20:44:40 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/categories/cloud/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 01 Jan 2027 21:04:11 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/categories/cloud/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Kubernetes v1.38: Reporting Node Drain Progress: Platform Engineering Guide</title>
+      <link>https://kasdevtech.com/devops/kubernetes-v138-reporting-node-drain-progress-platform-engineering-guide/</link>
+      <pubDate>Fri, 01 Jan 2027 21:04:11 +0000</pubDate>
+      
+      <guid>https://kasdevtech.com/devops/kubernetes-v138-reporting-node-drain-progress-platform-engineering-guide/</guid>
+      <description>
+        
+          
+            Practical summary of the latest updates around Kubernetes v1.38: Reporting Node Drain Progress, with implications for engineering teams.
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>A researcher typed &#34;hi&#34; into OpenAI’s Codex — and seven private credentials left his computer - The New Stack: Azure Real-World Scenario Guide</title>
+      <link>https://kasdevtech.com/azure/a-researcher-typed-hi-into-openais-codex-and-seven-private-credentials-left-his-computer-the-new-sta/</link>
+      <pubDate>Fri, 01 Jan 2027 21:03:09 +0000</pubDate>
+      
+      <guid>https://kasdevtech.com/azure/a-researcher-typed-hi-into-openais-codex-and-seven-private-credentials-left-his-computer-the-new-sta/</guid>
+      <description>
+        
+          
+            Practical summary of the latest updates around A researcher typed &#34;hi&#34; into OpenAI’s Codex — and seven private credentials left his computer - The New Stack, with implications for engineering teams.
+          
+          
+        
+      </description>
+    </item>
+    
     <item>
       <title>How Senpex built a logistics MCP server on Amazon Bedrock AgentCore: AI Implementation Guide</title>
       <link>https://kasdevtech.com/ai/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore-ai-implementation-guide/</link>

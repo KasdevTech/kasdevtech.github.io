@@ -7,7 +7,23 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <copyright>KASDEVTECH</copyright>
-    <lastBuildDate>Tue, 29 Dec 2026 20:57:13 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/categories/devops/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 01 Jan 2027 21:04:11 +0000</lastBuildDate><atom:link href="https://kasdevtech.com/categories/devops/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Kubernetes v1.38: Reporting Node Drain Progress: Platform Engineering Guide</title>
+      <link>https://kasdevtech.com/devops/kubernetes-v138-reporting-node-drain-progress-platform-engineering-guide/</link>
+      <pubDate>Fri, 01 Jan 2027 21:04:11 +0000</pubDate>
+      
+      <guid>https://kasdevtech.com/devops/kubernetes-v138-reporting-node-drain-progress-platform-engineering-guide/</guid>
+      <description>
+        
+          
+            Practical summary of the latest updates around Kubernetes v1.38: Reporting Node Drain Progress, with implications for engineering teams.
+          
+          
+        
+      </description>
+    </item>
+    
     <item>
       <title>Should you still roll your own AI SRE? - The New Stack: Platform Engineering Guide</title>
       <link>https://kasdevtech.com/devops/should-you-still-roll-your-own-ai-sre-the-new-stack-platform-engineering-guide/</link>
